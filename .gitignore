@@ -11,6 +11,7 @@ pnpm-debug.log*
 
 auto-imports.d.ts
 components.d.ts
+<<<<<<< HEAD
 
 src/backup/
 *.bak*
@@ -18,3 +19,5 @@ src/backup/
 HYPNOSIS_APP_CHANGELOG.md
 REMOTE_FRONTEND.md
 /ST开发指南DB
+=======
+>>>>>>> ff8b18154b005eb6d0376a11ef6c9c1cbcc6440b
